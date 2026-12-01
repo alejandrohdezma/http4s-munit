@@ -1,1 +1,1 @@
-addSbtPlugin("com.alejandrohdezma" % "sbt-dependencies" % "0.44.0")
+addSbtPlugin("com.alejandrohdezma" % "sbt-dependencies" % "0.46.0")
